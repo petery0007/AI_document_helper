@@ -1,0 +1,16 @@
+# Python 相关
+__pycache__/
+venv/
+.env
+*.pyc
+*.pyo
+
+# 前端相关
+node_modules/
+dist/
+.DS_Store
+
+# 数据文件
+data/
+*.db
+volumes/
